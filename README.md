@@ -1,2 +1,2 @@
-# CS361_SML_Practice
-SML Homework Assignment. All code from slides
+# CS361
+This repository contains all practice functions from the Prolog and SML slides. 
