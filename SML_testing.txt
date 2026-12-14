@@ -1,0 +1,112 @@
+double(4);  (* 8 *)
+double(3);  (* 6 *)
+double(10); (* 20 *)
+
+max(1,2,3);  (* 3 *)
+max(6,2,0);  (* 6 *)
+max(1,18,5); (* 18 *)
+
+factorial(12); (* 479001600 *)
+factorial(5);  (* 120 *)
+factorial(3);  (* 6 *)
+
+gcd(12,30); (* 6 *)
+gcd(1,20);  (* 1 *)
+gcd(25,70); (* 5 *)
+
+concat([2,3,6,5],[0,1]);        (* [2, 3, 6, 5, 0, 1] *)
+concat([1,6,0,33],[50,1, 30]);  (* [1, 6, 0, 33, 50, 1, 30] *)
+concat([2,3,6,5],[0,13]);       (* [2, 3, 6, 5, 0, 13] *)
+
+length([2,3,4]);       (* 3 *)
+length([5,7,2,88,3]);  (* 5 *)
+length([]);            (* 0 *)
+
+doubleall([1,2,3]);     (* [2,4,6] *)
+doubleall([7,12,3,0]);  (* [14, 24, 6, 0] *)
+doubleall([1,9,10,4]);  (* [2, 18, 20, 8] *)
+
+reverse([1,2,3]);       (* [3,2,1] *)
+reverse([7,12,3,0]);   	(* [0, 3, 12, 7] *)
+reverse([1,5,6,7,2]);  	(* [2, 7, 6, 5, 1] *)
+
+reverse_alternate([1,2,3]);       (* [3,2,1] *)
+reverse_alternate([7,12,3,0]);    (* [0, 3, 12, 7] *)
+reverse_alternate([1,5,6,7,2]);   (* [2, 7, 6, 5, 1] *)
+
+factorial_alternate(12); (* 479001600 *)
+factorial_alternate(5);  (* 120 *)
+factorial_alternate(3);  (* 6 *)
+
+length_alternate([2,3,4]);       (* 3 *)
+length_alternate([5,7,2,88,3]);  (* 5 *)
+length_alternate([]);            (* 0 *)
+
+concat_alternate([2,3,6,5],[0,1]);        (* [2, 3, 6, 5, 0, 1] *)
+concat_alternate([1,6,0,33],[50,1, 30]);  (* [1, 6, 0, 33, 50, 1, 30] *)
+concat_alternate([2,3,6,5],[0,13]);       (* [2, 3, 6, 5, 0, 13] *)
+
+square(2);  (* 4 *)
+square(4);  (* 16 *)
+square(6);  (* 36 *)
+
+apply(square, [1,2,3]);        (* [1, 4, 9] *)
+apply(factorial, [1,2,3]);     (* [1, 2, 6] *)
+apply(double, [1,2,3]);	       (* [2, 4, 6] *)
+
+exp(3, 4);  (* 81 *)
+exp(3, 2);  (* 9 *)
+exp(3, 0);  (* 1 *)
+
+exp_curried 3 4;  (* 81 *)
+exp_curried 3 2;  (* 9 *)
+exp_curried 3 0;  (* 1 *)
+
+plus(Suc(Zero)); 			(* fn *)
+plus(Suc(Zero)) (Suc(Zero));		(* Suc (Suc Zero) *)
+plus(Suc(Suc(Zero))) (Suc(Zero));	(* Suc (Suc (Suc Zero)) *)
+
+
+times(Suc(Zero));			(* fn *)
+times(Suc(Zero)) (Suc(Zero));		(* Suc (Suc Zero) *)
+times(Suc(Suc(Zero))) (Suc(Zero));	(* Suc (Suc (Suc (Suc Zero))) *)
+
+
+natint(Suc (Suc (Suc Zero)));				(* 3 *)
+natint(Suc (Suc (Suc (Suc (Suc Zero)))));		(* 5 *)
+natint(Suc (Suc (Suc (Suc (Suc (Suc (Suc Zero)))))));	(* 7 *)
+
+intnat(3);  (* Suc (Suc Zero)) *)
+intnat(5);  (* Suc (Suc (Suc (Suc (Suc Zero)))) *)
+intnat(1);  (* Suc Zero *)
+
+lookup(btempty, 1);  (* false *)
+lookup(t2, 3);	     (* false *)
+lookup(t3, 5);	     (* true *)
+
+
+inorder(t1);   (* [1] *)
+inorder(t2);   (* [3,2,4] *)
+inorder(t4);   (* ["4", "+", "5", "*", "6"] *)
+
+preorder(t1);  (* [1] *)
+preorder(t2);  (* [2,3,4] *)
+preorder(t4);  (* ["*", "+", "4", "5", "6"] *)
+
+postorder(t1);  (* [1] *)
+postorder(t2);  (* [4,3,2] *)
+postorder(t4);  (* ["4", "5", "+", "6", "*"] *)
+
+left_subtree t1;  (* btempty *)
+left_subtree t2;  (* bt (3, btempty, btempty) *)
+left_subtree t4;  (* bt ("+", bt ("4", btempty, btempty), bt ("5", btempty, btempty)) *)
+
+right_subtree t1;  (* btempty *)
+right_subtree t2;  (* bt (4, btempty, btempty) *)
+right_subtree t4;  (* bt ("6", btempty, btempty) *)
+
+label t1;  (* 1 *)
+label t2;  (* 2 *)
+label t4;  (* "*" *)
+
+
